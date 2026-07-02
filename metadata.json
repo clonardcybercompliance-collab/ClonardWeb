@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Clonard Cyber Compliance Limited",
+  "description": "A highly professional, responsive corporate landing page for Clonard Cyber Compliance Limited, featuring information security advisory, compliance consulting, vulnerability audits, and client reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
